@@ -1,14 +1,20 @@
 // JS Codes
 
 const button = document.querySelector(".btn");
-const first_player = document.querySelector('.first_player')
-const second_player = document.querySelector('.second_player')
+const first_player_img = document.querySelector('.first_player')
+const second_player_img = document.querySelector('.second_player')
 const result = document.querySelector('.result');
 const btn = document.querySelector('.btn');
+result.textContent = "You are first player. Click the button to start a game"
+
+//takroriy kodlarning  kamaytirish uchun funksiya
+function getRandomNumber(num){
+    return Math.round(Math.random () *num)
+}
 
 button.addEventListener("click", () => {
-    const first_random_number = Math.round(Math.random() * 2);
-    const second_random_number = Math.round(Math.random() * 2);
+    const first_random_number = getRandomNumber(2);
+    const second_random_number = getRandomNumber(2);
 
 
      if (first_random_number == 0) {
@@ -58,7 +64,6 @@ button.addEventListener("click", () => {
 
 
 });
- result.textContent = "You are first player. Click the button to start a game"
 
 
    
