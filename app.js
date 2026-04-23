@@ -12,3 +12,20 @@ button.addEventListener("click", () => {
 
 });
 
+    if (first_random_number == 0) {
+        first_player_img.setAttribute('src', './img/🖐️.png')
+    } else if (first_random_number == 1) {
+        first_player_img.setAttribute('src', './img/✊.png')
+    } else {
+        first_player_img.setAttribute('src', ' ./img/✌️.png')
+    }
+
+
+    if (second_random_number == 0) {
+        second_player_img.setAttribute('src', './img/🖐️.png')
+    } else if (second_random_number == 1) {
+        second_player_img.setAttribute('src', './img/✊.png')
+    } else {
+        second_player_img.setAttribute('src', ' ./img/✌️.png')
+    }
+
