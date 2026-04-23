@@ -13,19 +13,19 @@ button.addEventListener("click", () => {
 });
 
     if (first_random_number == 0) {
-        first_player_img.setAttribute('src', './img/qogoz.png')
+        first_player_img.setAttribute('src', './img/qogoz.jpg')
     } else if (first_random_number == 1) {
-        first_player_img.setAttribute('src', './img/tosh.png')
+        first_player_img.setAttribute('src', './img/tosh.jpg')
     } else {
-        first_player_img.setAttribute('src', ' ./img/qaychi.png')
+        first_player_img.setAttribute('src', ' ./img/qaychi.jpg')
     }
 
 
     if (second_random_number == 0) {
-        second_player_img.setAttribute('src', './img/qogoz.png')
+        second_player_img.setAttribute('src', './img/qogoz.jpg')
     } else if (second_random_number == 1) {
-        second_player_img.setAttribute('src', './img/tosh.png')
+        second_player_img.setAttribute('src', './img/tosh.jpg')
     } else {
-        second_player_img.setAttribute('src', ' ./img/qaychi.png')
+        second_player_img.setAttribute('src', ' ./img/qaychi.jpg')
     }
 
