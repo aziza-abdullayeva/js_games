@@ -10,9 +10,8 @@ button.addEventListener("click", () => {
     const first_random_number = Math.round(Math.random() * 2);
     const second_random_number = Math.round(Math.random() * 2);
 
-});
 
-    if (first_random_number == 0) {
+     if (first_random_number == 0) {
         first_player_img.setAttribute('src', './img/qogoz.jpg')
     } else if (first_random_number == 1) {
         first_player_img.setAttribute('src', './img/tosh.jpg')
@@ -29,3 +28,37 @@ button.addEventListener("click", () => {
         second_player_img.setAttribute('src', ' ./img/qaychi.jpg')
     }
 
+    // 0= qaychi
+    // 1=tosh
+    // 2=qogoz
+
+    // birinchi o'yinchi yutadigan kompinatsiyalar
+    if(first_random_number == 0 && second_random_number==1){
+        result.textContent = "siz yutdingiz"
+        result.style.color = "green"
+    }else if(first_random_number == 1 && second_random_number == 2){
+        result.textContent = "siz yutdingiz"
+        result.style.color= "green"
+    }else if(first_random_number == 2 && second_random_number == 0){
+        result.textContent = "siz yutdingiz"
+        result.style.color = "green"
+    }
+
+    // durrang bo'ladigan kombinatsiyalar
+    else if(first_random_number == second_random_number){
+        result.textContent = "durrang"
+        result.style.color = "blue"
+    }
+
+    //ikkinchi o'yinchi yutadigan kombinatsiyalar
+    else{
+        result.textContent = "siz yutqazdingiz"
+        result.style.color = "red"
+    }
+
+
+});
+ result.textContent = "You are first player. Click the button to start a game"
+
+
+   
