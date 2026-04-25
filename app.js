@@ -12,6 +12,15 @@ function getRandomNumber(num){
     return Math.round(Math.random () *num)
 }
 
+function setImageAttribute(random_num, img){
+    if(random_num == 0){
+        img.setAttribute('src', './img/qaychi.jpg');
+    }else if(random_num == 1){
+        img.setAttribute('src', './img/qogoz.jpg')
+    }else {
+        img.setAttribute('src', './img/tosh.jpg')
+    }
+}
 button.addEventListener("click", () => {
     const first_random_number = getRandomNumber(2);
     const second_random_number = getRandomNumber(2);
